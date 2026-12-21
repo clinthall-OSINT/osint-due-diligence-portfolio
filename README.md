@@ -1,3 +1,4 @@
+## Overview
 # Passive Public-Source Due Diligence & OSINT Research
 
 I help founders, compliance teams, and small businesses make informed decisions using **strictly passive, public-source intelligence**. Every deliverable relies solely on publicly accessible records, archived web data, and non-intrusive infrastructure review—no active scanning, social engineering, or unauthorized access.
