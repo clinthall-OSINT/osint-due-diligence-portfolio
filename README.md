@@ -1,5 +1,6 @@
+
+Clint Hall — OSINT & Due Diligence
 ---
-title: Clint Hall — OSINT & Due Diligence
 description: Passive, public-source open-source intelligence and entity due-diligence research.
 ---
 
