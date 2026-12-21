@@ -1,4 +1,11 @@
-## Overview
+---
+title: Clint Hall — OSINT & Due Diligence
+description: Passive, public-source open-source intelligence and entity due-diligence research.
+---
+
+I help founders, compliance teams, and small businesses make informed decisions using **strictly passive, public-source intelligence**. Every deliverable relies solely on publicly accessible records, archived web data, and non-intrusive infrastructure review—no active scanning, social engineering, or unauthorized access.
+
+## Sample Reports
 # Passive Public-Source Due Diligence & OSINT Research
 
 I help founders, compliance teams, and small businesses make informed decisions using **strictly passive, public-source intelligence**. Every deliverable relies solely on publicly accessible records, archived web data, and non-intrusive infrastructure review—no active scanning, social engineering, or unauthorized access.
