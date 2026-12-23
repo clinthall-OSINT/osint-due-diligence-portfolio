@@ -18,8 +18,14 @@ Each sample is delivered as a clean, metadata-scrubbed PDF with verified screens
 * **Historical Web & Archival Verification** — Track changes to public pages, claims, and policies over time via archived snapshots.
 * **Passive Infrastructure Review** — Map public DNS records, certificate transparency logs, and openly exposed services without touching target systems.
 * **Executive-Ready Reporting** — Clear findings, plain-English risk takeaways, and clean source documentation ready to share with stakeholders.
+ 
+## Methodology & Templates
+All engagements follow a strictly passive, public-source workflow with metadata-scrubbed deliverables:
 
-## Contact
+* [OSINT Due-Diligence Report Template](methodology/osint_report_template.md)
+* [Standard Operating Procedure & Checklist](methodology/osint_due_diligence_sop_checklist.md)
+ 
+ ## Contact
 
 Available for remote freelance due-diligence and passive OSINT research engagements.
 
